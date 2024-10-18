@@ -3,13 +3,13 @@ Welcome to the EconSim wiki!
 This wiki documents the development effort of EconSim as well as future milestones and aspirations.
 
 
-Milestones and Progress Report:
+## Milestones and Progress Report:
 
-v0.1 - basic economic simulator running for a long time where every profession is trading
+### v0.1 - basic economic simulator running for a long time where every profession is trading
 
-Goals:
+## Goals:
 
-v0.2 - MVP prototype with a game loop
+### v0.2 - MVP prototype with a game loop
  - Player has a few levers to stabilize economy and prevent unrest and coup (lose condition)
  - User interactions
     - Submit bid/asks on the auction to stabilize supply/demand
@@ -18,10 +18,14 @@ v0.2 - MVP prototype with a game loop
  - Natural disasters and hardships that progressively makes it harder to not lose
  - plug all infinite sources (agent respawn gets money and food from nothing)
  - [Progress Report Oct 18,2024](https://github.com/omikun/EconSim/wiki/v0.2-Progress-update)
-v0.3
+
+### v0.3
+
  - death and births of agents - population grows and shrinks with economic conditions
  - aging mechanic, requires certain reproduction rate - need agent state machine, might push off to later
-v0.4 and beyond
+
+### v0.4 and beyond
+
  - Banks - can make loans based on fractional reserve lending, create credit bubbles.
  - Agent development - agents invest surplus cash to develop new production abilities to become bigger, may develop scaling overheads.
  - Mergers - agents can buy competitions out.
