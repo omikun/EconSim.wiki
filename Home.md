@@ -34,4 +34,8 @@ This wiki documents the development effort of EconSim as well as future mileston
  - Separate currencies - each national market has its own set of currencies; inflation rate; exchange rate.
  - Hegemony - win condition
    - gain or lose points based on how other nations react to you (fear, respect, dependence)
+ - labor unions vs corporations
+   - labor strikes; determined by amount of cash and food in each worker's inventory before they accept corp terms
+   - corp back down when they can't take any more losses or some external pressure (PR? gov? check out the Boeing strike )
+
 
