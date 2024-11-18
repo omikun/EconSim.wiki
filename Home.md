@@ -37,7 +37,7 @@ This wiki documents the development effort of EconSim as well as future mileston
  - labor unions vs corporations
    - labor strikes; determined by amount of cash and food in each worker's inventory before they accept corp terms
    - corp back down when they can't take any more losses or some external pressure (PR? gov? check out the Boeing strike )
-Trust
- - higher trust correlates with lower wealth inequality
+ - Trust
+   - higher trust correlates with lower wealth inequality
 
 
