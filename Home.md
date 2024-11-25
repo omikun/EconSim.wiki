@@ -17,7 +17,8 @@ This wiki documents the development effort of EconSim as well as future mileston
     - Welfare cash to respawn bankrupt agents/reduce population drop
  - Natural disasters and hardships that progressively makes it harder to not lose
  - plug all infinite sources (agent respawn gets money and food from nothing)
- - [Progress Report Oct 18,2024](https://github.com/omikun/EconSim/wiki/v0.2-Progress-update)
+ - [Progress Report Oct 18, 2024](https://github.com/omikun/EconSim/wiki/v0.2-Progress-update)
+ - [Progress Report Nov 24, 2024](https://github.com/omikun/EconSim/wiki/v0.2-update-2)
 
 ### v0.3
 
