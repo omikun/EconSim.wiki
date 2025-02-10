@@ -19,7 +19,7 @@ This wiki documents the development effort of EconSim as well as future mileston
  - plug all infinite sources (agent respawn gets money and food from nothing)
  - [Progress Report Oct 18, 2024](https://github.com/omikun/EconSim/wiki/v0.2-Progress-update)
  - [Progress Report Nov 24, 2024](https://github.com/omikun/EconSim/wiki/v0.2-update-2)
-
+ - [Progress Report Feb 10, 2025](https://github.com/omikun/EconSim/wiki/v0.2-Update-3:-Reboot-2)
 ### v0.3
 
  - death and births of agents - population grows and shrinks with economic conditions
