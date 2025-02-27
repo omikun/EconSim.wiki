@@ -37,6 +37,7 @@ Each turn an agent will
 - Determine number of bids to make to refill inventory based on available food and cash on hand
 - Borrows money from bank if not enough to bid on things or pay back on loan
 - Makes loan payments before bidding
+- [Detailed Overview](https://github.com/omikun/EconSim/wiki/EconAgent-breakdown-by-externally-accessible-data-and-functions)
 
 ### Government
 A derivative of EconAgent. Government is the player controlled character that can make direct impact to the simulation
@@ -47,3 +48,4 @@ A derivative of EconAgent. Government is the player controlled character that ca
 ### InventoryItem.cs
 Each item adjusts it's own price beliefs after each round of trading
 - uses market condition, avg trading prices, number of goods sold/bought by agent, inventory quantity, etc to raise or lower it's own expectation of it's own price (which may be very different from actual price because transaction prices are averaged across bid and ask prices)
+- [Detailed overview](https://github.com/omikun/EconSim/wiki/Price-Belief-Updates)
