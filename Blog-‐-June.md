@@ -10,6 +10,8 @@ But agents age so at some point they die off. This slows population growth but t
 I added a maximum food production limit, because at some point we run out of land. But this combined with flooring the production numbers resulted in total production halving after the number of farmers cross a certain threshold. While this created an issue where non farmers died off and then farmers started dying off, I liked the boom and bust cycles which I'll pursue next.
 <img width="897" alt="Screenshot 2025-06-09 at 2 06 33 PM" src="https://github.com/user-attachments/assets/42b5a6fb-f24d-446f-9070-e7c26f72b426" />
 
-After I removed the artificial production cut off, the population cliffs disappeared.
+After I removed the artificial production cut off, the population cliffs disappeared and population stabilized pretty well.
 <img width="905" alt="Screenshot 2025-06-09 at 3 07 48 PM" src="https://github.com/user-attachments/assets/570250da-f8a0-4cf0-99b4-e5461f9b33a4" />
 
+I added famine/feast multipliers at t=800 and t=1300, respectively. You can see food inventory was already going down around t=700 as population was going up to 200. Demand for food goes up while production remains flat at 200, so new agents go into farming to no avail. When famine hits and production is capped to 50, loggers and carpenters die off in a cliff and farmers start to shrink. At t=1300 you see farmers slowly drop due to natural aging and no agents go into farming due to sudden supply (demand doesn't change as a result of supply, currently) and new agents go into logging and carpentry until t=1800 when food inventory has dropped by a lot so demand for food goes up and new agents all go into farming due to sudden demand. This economy makes so much sense when there is a perfect allocation of resources!
+<img width="914" alt="Screenshot 2025-06-09 at 10 27 25 PM" src="https://github.com/user-attachments/assets/c4065815-c126-4310-b59c-3baded227912" />
