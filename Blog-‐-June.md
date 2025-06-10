@@ -1,5 +1,9 @@
 June 9, 2025
-I restarted the trading algorithm to better understand its behavior with a much smaller number of variables, this time in Python with minimal boilerplate so I can iterate on ideas without getting bogged down with maintaining various classes and interfaces. So far I have a base implementation with no concept of money. All trade is based on supply and demand, where supply is everything produced and demand is based on max inventory - current inventory. Everyone is honest and bid only what will fill their inventory. Supply is distributed proportionally and prioritized based on demand in integer units. So when demand > supply, as is usually the case so far, the most needy gets it first. 
+
+I restarted the trading algorithm to better understand its behavior with a much smaller number of variables, this time in Python with minimal boilerplate that outputs some graphs and some debug log so I can iterate on ideas without getting bogged down with maintaining various classes and interfaces. 
+
+So far I have a base implementation with no concept of money but with private inventory. Money was causing all sorts of problems for me so I wanted to remove that from the equation for now. I was hearing how price is a signal for supply and demand, and since I know supply and demand from the simulation, I can skip pricing for now and deal with it later. So trade is communistic: from those who can provide to those who need it. All trade is based on supply and demand, where supply is everything produced and demand is based on available capacity based on max inventory. All goods are pooled together and then redistributed based on their demand. Everyone is honest and bid only what will fill their inventory. Supply is distributed proportionally and prioritized based on demand in integer units. So when demand > supply, as is usually the case so far, the most needy gets it first. 
+
 
 So far so good. Population and inventory explodes with time as new pop takes up trades that produce the most demanded good.
 <img width="925" alt="Screenshot 2025-05-31 at 9 53 21 AM" src="https://github.com/user-attachments/assets/793ac359-ba8d-415e-a213-3c151d4e0c8c" />
