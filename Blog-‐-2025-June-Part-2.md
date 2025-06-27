@@ -16,7 +16,9 @@ Starvation has been generously extended to 20 rounds, and getting at least 1 uni
 
 ## Analysis
 <img width="1555" alt="Screenshot 2025-06-26 at 6 37 49 PM" src="https://github.com/user-attachments/assets/f97cbaa4-abfb-412a-8340-c274ff6fe612" />
+
 Price drops with time. The overall population also increases, so that mostly makes sense when the supply of cash is fixed at around 1000 for the system. Inventory over time is a little hard to make out, but on a per capita basis the number of furnitures per agent goes toward 2, the maximum, but so does wood? Food is much more erratic, although there is no inheritance of goods. So goods do fall through the system when an agent dies, and it is quite a bit (not pictured). 
+
 
 Cash vs time is an interesting one. Initially when max inventory was 20 for every good for each agent, carpenters would get all the money early on and they'd have nothing to spend it on as they would only buy 1 unit of each good each round, as would anyone else as long as they can afford it. Limiting furnitures to 2 per inventory slowed down money accumulation to carpenters, and forcing 16 food and 4 wood per round redistributed the money better. The sharp drops is likely when a rich person dies and their offspring are not of the same profession. As in round ~200 blue drops but green moves up by the same amount. The carpenters had some farmer offsprings! Now there is no life cycle of agents, the round they are born they start working until they die. It would be fun to add childhood and student hood that that just complicates things that I don't want to worry about right now. 
 
